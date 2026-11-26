@@ -1,0 +1,356 @@
+{
+  "meta": {
+    "title": "የማያልፍ የለም (Nothing Lasts Forever)",
+    "language": "am",
+    "audience": "My family on Telegram, watching on phones; secondarily anyone on YouTube who is job-hunting",
+    "intent": "Family feel the hard months were seen and hear Mom's saying as what carried me through; strangers hear that it passes",
+    "logline": "After graduating, I spent almost a year walking Addis from one unpaid internship to the next, until my mother's saying came true."
+  },
+  "style": {
+    "block": "warm gouache illustration, visible brush texture, earthy ochre, terracotta and deep green palette, soft golden light, gentle paper grain, Addis Ababa, Ethiopia",
+    "negative": "text, letters, logos, watermark, photorealistic, extra fingers, deformed hands, distorted face, signature, multiple views, character turnaround, face of the mother"
+  },
+  "characters": [
+    {
+      "id": "author",
+      "description": "a young Ethiopian graduate in their mid-twenties with Habesha features and warm brown skin, short dark hair, slim build, plain light-blue shirt, dark trousers, worn brown leather shoes, always carrying a worn black canvas backpack",
+      "sheet_prompt": "a single full-body portrait of one person standing, front view, plain cream background",
+      "seed": 1101
+    },
+    {
+      "id": "mother",
+      "description": "an Ethiopian woman in her late fifties with warm brown skin and a kind face, a white netela shawl over her hair and shoulders with a green, yellow and red tibeb border, a long white cotton dress, a thin silver ring; an illustrated character, not a likeness of any real person",
+      "sheet_prompt": "a single portrait of one woman sitting on a low wooden stool, front view, plain cream background",
+      "seed": 2302
+    }
+  ],
+  "voice": {
+    "name": "Charon",
+    "style": "warm, unhurried and reflective, like someone remembering a hard time with gratitude"
+  },
+  "music": {
+    "caption": "gentle Ethiopian krar melody over a soft warm string pad, tizita mood, nostalgic and hopeful, sparse, slow, instrumental",
+    "bpm": 72,
+    "key": "C Minor",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "chosen_seed": 22,
+    "cues": [
+      {
+        "shot": "s01",
+        "note": "sparse krar alone"
+      },
+      {
+        "shot": "s05",
+        "note": "pad enters under the walking"
+      },
+      {
+        "shot": "s06",
+        "note": "drop to sparse krar, near silence, let the shoes breathe"
+      },
+      {
+        "shot": "s08",
+        "note": "gentle build at the turn"
+      },
+      {
+        "shot": "s10",
+        "note": "resolve, theme returns"
+      }
+    ],
+    "ducking": {
+      "threshold": 0.02,
+      "ratio": 6,
+      "attack_ms": 300,
+      "release_ms": 1500,
+      "music_gain_db": -6
+    }
+  },
+  "shots": [
+    {
+      "id": "s01",
+      "reason": "Opens the proverb: my mother pours for me at my lowest; the same frame returns reversed in s10",
+      "beat": "Mom's saying",
+      "shot_size": "close",
+      "duration_hint": 7,
+      "keyframe": {
+        "prompt": "wide shot, side view, in a modest Addis Ababa home coffee corner with warm afternoon side light and incense smoke, a low wooden coffee table between two low wooden stools, a clay jebena on a woven mat. On the left: the older woman from the second reference image, grey-streaked hair under a white netela with a green, yellow and red tibeb border, long white dress, no backpack, leans forward and pours a thin stream of coffee from the clay jebena into a small white sini cup in front of her son. On the right: her son, the young man from the first reference image, in a light-blue shirt, dark trousers and brown shoes, sits hunched on his stool, elbows on knees, looking down at the floor, discouraged; his black backpack lies on the floor beside his stool. Only these two people",
+        "characters": [
+          "author",
+          "mother"
+        ],
+        "seed": 511,
+        "negative": "text, letters, logos, watermark, photorealistic, extra fingers, deformed hands, distorted face, signature, multiple views, character turnaround, extra people"
+      },
+      "motion": {
+        "backend": "wan",
+        "prompt": "the coffee pours slowly into the cup, incense smoke drifts, camera static",
+        "kenburns": "in",
+        "seed": 1
+      },
+      "narration": {
+        "am": "እናቴ ከልጅነቴ ጀምሮ ሁሌም እንዲህ ትል ነበር፦ «የማያልፍ የለም»።",
+        "en": "Ever since I was a child, my mother would say: \"Nothing lasts forever.\""
+      },
+      "vertical": {
+        "mode": "blurfill",
+        "crop_x": 0.5
+      }
+    },
+    {
+      "id": "s02",
+      "reason": "Sets up hope and the starting point",
+      "beat": "Graduation",
+      "shot_size": "wide",
+      "duration_hint": 6,
+      "keyframe": {
+        "prompt": "wide shot of the young graduate in a black graduation gown and cap standing proudly in a sunny courtyard, family around them as soft silhouettes",
+        "characters": [
+          "author"
+        ],
+        "seed": 102
+      },
+      "motion": {
+        "backend": "kenburns",
+        "prompt": "",
+        "kenburns": "out"
+      },
+      "narration": {
+        "am": "እኔም እሷ እንደምትለው፣ ከግቢ ስመረቅ ከባዱ ጊዜ አለፈ ብዬ ነበር።",
+        "en": "Just as she said, when I graduated, I thought the hard times had passed."
+      },
+      "vertical": {
+        "mode": "blurfill",
+        "crop_x": 0.5
+      }
+    },
+    {
+      "id": "s03",
+      "reason": "The struggle begins: one of many graduates searching for too few jobs",
+      "beat": "Applications and silence",
+      "shot_size": "medium",
+      "duration_hint": 7,
+      "keyframe": {
+        "prompt": "medium shot, side view: the graduate leans one shoulder against a crowded job vacancy notice board, head bowed, reading a pinned notice with a worried, discouraged face; his left arm holds a thick folder of printed CVs tight against his chest and his right arm hangs loosely at his side; neither of his hands touches the board or the notices; he has exactly two arms and two hands; the black backpack on his back; a little further along the board other adult job seekers in shirts and jackets read the notices; the board has no heading; daylight",
+        "characters": [
+          "author"
+        ],
+        "seed": 134,
+        "negative": "text, letters, logos, watermark, photorealistic, extra fingers, deformed hands, distorted face, signature, multiple views, character turnaround, face of the mother, extra hands, third hand, hand on the notice"
+      },
+      "motion": {
+        "backend": "kenburns",
+        "prompt": "",
+        "kenburns": "in"
+      },
+      "narration": {
+        "am": "ከዚያም እንደማንኛውም ተመራቂ አፕላይ ማድረግ ጀመርኩ። በደርዘን የሚቆጠሩ። መልሱ ግን ሁሌም ዝምታ ነበር።",
+        "en": "Then, like every graduate, I started applying. Dozens of times. The answer was always silence."
+      },
+      "vertical": {
+        "mode": "crop",
+        "crop_x": 0.5
+      }
+    },
+    {
+      "id": "s04",
+      "reason": "Shows doing everything possible, even working for free",
+      "beat": "Unpaid work",
+      "shot_size": "medium",
+      "duration_hint": 7,
+      "keyframe": {
+        "prompt": "medium shot of the graduate helping in a busy small office, carrying files, the black backpack on their shoulder, others at desks in the background",
+        "characters": [
+          "author"
+        ],
+        "seed": 104
+      },
+      "motion": {
+        "backend": "kenburns",
+        "prompt": "",
+        "kenburns": "right"
+      },
+      "narration": {
+        "am": "ልምድ ይሆነኝ ይሆን ብዬ ያለ ክፍያ ኢንተርንሺፕ ሰራሁ።",
+        "en": "I took unpaid internships, hoping they would at least give me experience."
+      },
+      "vertical": {
+        "mode": "crop",
+        "crop_x": 0.5
+      }
+    },
+    {
+      "id": "s05",
+      "reason": "The emotional heart: no money for a taxi or for time with friends (user test 1)",
+      "beat": "Walking Addis",
+      "shot_size": "wide",
+      "duration_hint": 8,
+      "keyframe": {
+        "prompt": "wide shot, side view: the graduate walks mid-stride from left to right along a long dusty Addis Ababa road in harsh midday sun, head down, not looking at the camera, passing a small cafe where a group of young friends laugh together at an outdoor table, minibuses, eucalyptus trees, the black backpack",
+        "characters": [
+          "author"
+        ],
+        "seed": 105
+      },
+      "motion": {
+        "backend": "wan",
+        "prompt": "the person walks steadily forward, a minibus passes in the background, camera tracks slowly alongside",
+        "kenburns": "left",
+        "seed": 5
+      },
+      "narration": {
+        "am": "እንኳን ከጓደኞቼ ጋር መዝናናት ይቅርና ብዙ ቀናት ለታክሲ የሚሆን ገንዘብ ስላልነበረኝ አዲስ አበባን በእግሬ አካለልኩ።",
+        "en": "Forget going out with friends. Most days I had no money even for a taxi, so I walked all over Addis."
+      },
+      "vertical": {
+        "mode": "crop",
+        "crop_x": 0.45
+      }
+    },
+    {
+      "id": "s06",
+      "reason": "Visual motif of endurance; the moment testers remembered most (user test 1), so it holds longest",
+      "beat": "Worn shoes",
+      "shot_size": "extreme_close",
+      "duration_hint": 8,
+      "keyframe": {
+        "prompt": "extreme close-up of a pair of falling-apart brown leather shoes on a cracked dusty pavement: the front of the sole torn loose and flapping open like a mouth, a large hole worn through the side, the leather split and cracked all over, scuffed raw patches, frayed knotted laces, dust on everything, low angle, long shadows",
+        "characters": [],
+        "seed": 116
+      },
+      "motion": {
+        "backend": "wan",
+        "prompt": "the shoes step forward slowly, dust lifts from the pavement, camera static at ground level",
+        "kenburns": "right",
+        "seed": 6
+      },
+      "narration": {
+        "am": "ጫማዬ ከተስፋዬ ቀድሞ አለቀ።",
+        "en": "My shoes wore out before my hope did."
+      },
+      "vertical": {
+        "mode": "crop",
+        "crop_x": 0.5
+      }
+    },
+    {
+      "id": "s07",
+      "reason": "Shows months passing and her words staying with me",
+      "beat": "Walking home at dusk",
+      "shot_size": "wide",
+      "duration_hint": 7,
+      "keyframe": {
+        "prompt": "wide shot at dusk from behind and slightly to the side: the graduate walks home away from the camera past a row of blue and white minibuses, shoulders tired, wearing one single black backpack on his back only, nothing on his chest, street lights coming on, warm orange sky",
+        "characters": [
+          "author"
+        ],
+        "seed": 107
+      },
+      "motion": {
+        "backend": "kenburns",
+        "prompt": "",
+        "kenburns": "left"
+      },
+      "narration": {
+        "am": "አንድ አመት የሚጠጋ ጊዜ እንዲህ አለፈ። በየምሽቱ ቃሏን እያስታወስኩ አለቅስ ነበር።",
+        "en": "Almost a year passed like this. Every night I cried, remembering her words."
+      },
+      "vertical": {
+        "mode": "crop",
+        "crop_x": 0.5
+      }
+    },
+    {
+      "id": "s08",
+      "reason": "The turn",
+      "beat": "The offer",
+      "shot_size": "close",
+      "duration_hint": 6,
+      "keyframe": {
+        "prompt": "close-up of hands holding a simple mobile phone whose screen glows brightly in a dim room, the black backpack strap visible, morning light at the edge of frame",
+        "characters": [],
+        "seed": 108
+      },
+      "motion": {
+        "backend": "wan",
+        "prompt": "the phone screen lights up, the hands tremble slightly, camera pushes in gently",
+        "kenburns": "in",
+        "seed": 8
+      },
+      "narration": {
+        "am": "ከዚያ አንድ ቀን ጠዋት ስልኬ ጮኸ። ያልጠበኩት ስራ።",
+        "en": "Then one morning my phone rang. A job I never expected."
+      },
+      "overlay_text": "እንኳን ደስ አለዎት!",
+      "vertical": {
+        "mode": "crop",
+        "crop_x": 0.5
+      },
+      "overlay_after_sentence": 1
+    },
+    {
+      "id": "s09",
+      "reason": "The payoff: the same person, now with a desk of my own at work",
+      "beat": "The office desk",
+      "shot_size": "medium",
+      "duration_hint": 6,
+      "keyframe": {
+        "prompt": "medium shot of the graduate sitting at a proper office desk in a bright open-plan office, a desktop monitor, a desk phone, neat files and a name plate without readable text, colleagues working at desks in the background, large windows, the same worn black canvas backpack hanging on the back of his chair, calm relieved smile",
+        "characters": [
+          "author"
+        ],
+        "seed": 109
+      },
+      "motion": {
+        "backend": "kenburns",
+        "prompt": "",
+        "kenburns": "in"
+      },
+      "narration": {
+        "am": "ያው እኔ ነኝ። ህይወቴ ግን ተቀየረ።",
+        "en": "Still me. But my life had changed."
+      },
+      "vertical": {
+        "mode": "crop",
+        "crop_x": 0.5
+      }
+    },
+    {
+      "id": "s10",
+      "reason": "Closes the circle: the same frame as s01 with the roles reversed, the proverb come true",
+      "beat": "Coffee with Mom",
+      "shot_size": "close",
+      "duration_hint": 8,
+      "keyframe": {
+        "prompt": "Edit the first reference image. Keep everything exactly the same: the room, the light, the watercolour style, the mother, her face, cup and smile, the table, the jebena, the navy suit, the kneeling pose, his hands and the pouring coffee. Change only the kneeling young man's head so that it matches the young man in the second reference image: short cropped dark hair close to the head, not slicked back and not combed up; warm brown skin as dark as in the second reference; a slim, youthful mid-twenties face with no stubble and no wrinkles. He keeps his warm smile",
+        "characters": [
+          "author"
+        ],
+        "seed": 582,
+        "negative": "text, letters, logos, watermark, photorealistic, extra legs, extra limbs, extra people, older man, wrinkles, slicked-back hair, pompadour, stubble, light skin",
+        "reference_image": "outputs/keyframes/s10-9a91dd277a88.png"
+      },
+      "motion": {
+        "backend": "wan",
+        "prompt": "the son pours coffee, the mother smiles, smoke drifts, camera static",
+        "kenburns": "out",
+        "seed": 10
+      },
+      "narration": {
+        "am": "አሁን ቡናዋን ስቀዳላት ያኔ ያለችኝ ይገባኛል፦ «የማያልፍ የለም»።",
+        "en": "Now, as I pour her coffee, I understand what she told me: \"Nothing lasts forever.\""
+      },
+      "vertical": {
+        "mode": "blurfill",
+        "crop_x": 0.5
+      }
+    }
+  ],
+  "end_card": {
+    "am": "በአርቴፊሻል ኢንተለጀንስ የተሰራ",
+    "en": "Made with AI: {models} · Inspired by my mother's words, shared with her permission",
+    "duration": 3
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "characters": {
+    "author": {
+      "key": "244b3c29a6eb823327248c5d0ac33b983db4523498819f8f1655d697be8f5d4b",
+      "model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "path": "outputs/characters/author-244b3c29a6eb.png"
+    },
+    "mother": {
+      "key": "f25fc348ede4b3bcfa29efc2976cf7b15d12d448aa712eb88ef2ea38b1fa84bf",
+      "model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "path": "outputs/characters/mother-f25fc348ede4.png"
+    }
+  },
+  "keyframes": {
+    "s01": {
+      "key": "5212b991a9f42c7af7819532874bf54ea8f58c8b73b6557732d143f08feb88e6",
+      "model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "path": "outputs/keyframes/s01-5212b991a9f4.png"
+    },
+    "s02": {
+      "key": "65524f975b580519170f390da3ef1e7e10c2449f6933945d7abf9a733edef797",
+      "model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "path": "outputs/keyframes/s02-65524f975b58.png"
+    },
+    "s03": {
+      "key": "0854889419960995378bbf5de33c0bf1d54c4e717df038254aab37bd8b9b4e52",
+      "model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "path": "outputs/keyframes/s03-085488941996.png"
+    },
+    "s04": {
+      "key": "2d78955422e677d7918ac9d5e10a0ca3780e6681644198baf979f0a1b1d85899",
+      "model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "path": "outputs/keyframes/s04-2d78955422e6.png"
+    },
+    "s05": {
+      "key": "130b3c03dfd8d7898e034596eda5180a0af5c7f69d02b595d1f5b1ac74ba52a1",
+      "model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "path": "outputs/keyframes/s05-130b3c03dfd8.png"
+    },
+    "s06": {
+      "key": "40403f7637af4fd2053e16fd1dbe2096d75a6d0c13a3c145a5a3065fad8abe69",
+      "model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "path": "outputs/keyframes/s06-40403f7637af.png"
+    },
+    "s07": {
+      "key": "4c624c61795aec0827723be4e634a3d38afe380f1fe51fe2741ad73b564d6b0a",
+      "model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "path": "outputs/keyframes/s07-4c624c61795a.png"
+    },
+    "s08": {
+      "key": "ec751590bb9eb022a1bf3bcd82f77b69a95c3481d47f5c3f85148f112a9736e3",
+      "model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "path": "outputs/keyframes/s08-ec751590bb9e.png"
+    },
+    "s09": {
+      "key": "051a27747ecc500eebe02bec6a0bb15c820267ed3bea9d1d8d6028632343e771",
+      "model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "path": "outputs/keyframes/s09-051a27747ecc.png"
+    },
+    "s10": {
+      "key": "d0062fd2522e3ad5c3e38385c0298db77ddb5bd33e3d80f21c4a6c65937ed446",
+      "model": "@cf/black-forest-labs/flux-2-klein-4b",
+      "path": "outputs/keyframes/s10-d0062fd2522e.png"
+    }
+  },
+  "music": {
+    "seed11": {
+      "key": "79557a9f3b0ecd6b543fbe9ce57ea58ad8ba0bbf44ca13fd76abfa88d9ed2ddc",
+      "model": "ACE-Step-1.5-turbo",
+      "path": "outputs/music/seed11-79557a9f3b0e.wav"
+    },
+    "seed22": {
+      "key": "7426d5460360539ab08082e445e42fe15d4152c59c98cf16cb2e57935aa2c70e",
+      "model": "ACE-Step-1.5-turbo",
+      "path": "outputs/music/seed22-7426d5460360.wav"
+    },
+    "seed33": {
+      "key": "91460057dea8f644e47b479f89ed9017674f20fda50f076b4a30c68e77f92ef8",
+      "model": "ACE-Step-1.5-turbo",
+      "path": "outputs/music/seed33-91460057dea8.wav"
+    }
+  },
+  "narration": {
+    "s01": {
+      "duration": 6.08,
+      "key": "074165eb4d8bcd9ad1a1a4ce0aec2ea5d19366bce263cf5c60628691f6daee02",
+      "model": "gemini-3.8-flash-tts",
+      "path": "outputs/narration/s01-074165eb4d8b.wav"
+    },
+    "s02": {
+      "duration": 6.93,
+      "key": "5c620a9d6f0f4702c69c774b253cb95dd977beb57e4241d38658daca20976a6d",
+      "model": "gemini-3.8-flash-tts",
+      "path": "outputs/narration/s02-5c620a9d6f0f.wav"
+    },
+    "s03": {
+      "duration": 10.81,
+      "key": "bd25623ad14ab5e873dcf0b47ae249608e1ca79dccd819fe61064a8cf4aff619",
+      "model": "gemini-3.8-flash-tts",
+      "path": "outputs/narration/s03-bd25623ad14a.wav"
+    },
+    "s04": {
+      "duration": 4.36,
+      "key": "4e3436bd9df529869e3f65010b4fb57ca916714bb805b85276d2267f3d67de92",
+      "model": "gemini-3.8-flash-tts",
+      "path": "outputs/narration/s04-4e3436bd9df5.wav"
+    },
+    "s05": {
+      "duration": 9.3,
+      "key": "e2242f8296a6d6862c0fa2894be29936a0c3b8967edff6847e182707412696ff",
+      "model": "gemini-3.8-flash-tts",
+      "path": "outputs/narration/s05-e2242f8296a6.wav"
+    },
+    "s06": {
+      "duration": 3.87,
+      "key": "b9fa57d89721253f41bbfc986b42804c07e89aea5d8848d851eabf850817a3b4",
+      "model": "gemini-3.8-flash-tts",
+      "path": "outputs/narration/s06-b9fa57d89721.wav"
+    },
+    "s07": {
+      "duration": 7.28,
+      "key": "54bd83a8df6e509c2c8155c5c8f3b5c6c7393990d809f52397049279a44c63a5",
+      "model": "gemini-3.8-flash-tts",
+      "path": "outputs/narration/s07-54bd83a8df6e.wav"
+    },
+    "s08": {
+      "duration": 6.19,
+      "key": "0058aef5695bf4134ea1c8924faa4929e2bade2ad449a991abe744881aa478b9",
+      "model": "gemini-3.8-flash-tts",
+      "path": "outputs/narration/s08-0058aef5695b.wav"
+    },
+    "s09": {
+      "duration": 5.05,
+      "key": "901e0836a79040e5dcf84c82d2bb68bfb4f08e4bf21667e8ab7364f6d392abc9",
+      "model": "gemini-3.8-flash-lite-tts",
+      "path": "outputs/narration/s09-901e0836a790.wav"
+    },
+    "s10": {
+      "duration": 5.63,
+      "key": "a19f5bb77fd01ea4a089c79184e5db15947e33899230561709bc6c9775ec9b21",
+      "model": "gemini-3.8-flash-lite-tts",
+      "path": "outputs/narration/s10-a19f5bb77fd0.wav"
+    }
+  }
+}
